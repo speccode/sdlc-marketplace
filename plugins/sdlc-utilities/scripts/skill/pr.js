@@ -186,7 +186,6 @@ function main() {
   const remoteForAuth = parseRemoteOwner(projectRoot);
   const expectedAccount =
     (typeof prConfigForAuth.expectedAccount === 'string' && prConfigForAuth.expectedAccount.trim()) ||
-    (remoteForAuth && remoteForAuth.owner) ||
     null;
 
   if (!ghAuthenticated) {
